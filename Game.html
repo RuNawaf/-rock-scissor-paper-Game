@@ -1,0 +1,205 @@
+                                        <!DOCTYPE html>
+                                        <html lang="en">
+                                        <head>
+                                            <meta charset="UTF-8">
+                                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                            <title>Rock-Paper-Scissors</title>
+                                            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+                                        </head>
+                                        <body>
+                                                <h1>Fun Game</h1>
+                                            <style>
+                                                
+                                                body{
+                                                    font-family: 'Poppins', sans-serif;
+                                                    background-color: rgb(18, 4, 37);
+                                                height: 100vh;
+                            margin: 0;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                            align-items: center;}
+                                            #win{
+                                                color: rgb(15, 105, 53);
+                                            }
+                                            #loss{
+                                                color: rgb(128, 1, 1);
+
+                                            } 
+                                            #tie{
+                                                color: rgb(223, 232, 126);
+
+                                            }
+                                                h1{
+                                                    color: white;
+                                                }
+                                                h2{
+                                                    color: white;
+                                                }
+                                            .R {
+                                                font-size: 25px;
+                                                color: black;
+                                                background-color: rgb(90, 200, 150);
+    transition: 0.3s;
+    }
+
+    .R:hover {
+    background-color: rgb(90, 199, 152);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+    }
+
+                                                h4{
+                                                color: white;
+        animation: colorMove 2s infinite;
+        }
+
+        @keyframes colorMove {
+        0%   { color: rgb(194, 2, 60); }
+        50%  { color: rgb(253, 229, 229); }
+        100% { color: rgb(194, 2, 60); }
+        }
+                                    .winTheme {
+        color: lime;
+        text-shadow: 0 0 10px lime;
+        }
+
+        .loseTheme {
+        color: red;
+        text-shadow: 0 0 10px red;
+        }
+
+        .tieTheme {
+        color: rgb(223, 232, 126);
+        text-shadow: 0 0 10px yellow;
+        }
+                
+                                            </style>
+                                        <div>  
+                                        <button class = "R" onclick="
+                                        const randomNum= Math.random();
+                                            if(randomNum>=2/3 && randomNum<1){ // its scissors and you choose roc
+                                            ComputerMove = 'scissor';
+                                            result = 'YOU WIN!';
+                                            countForWon++;
+                                            document.getElementById('win').textContent = countForWon;
+                                            }
+                                            if(randomNum>=1/3 && randomNum<2/3){
+                                            ComputerMove = 'paper';
+                                            result = 'YOU LOSS!';
+                                            countForLoss++;
+                                            document.getElementById('loss').textContent = countForLoss;
+                                            }
+                                            if(randomNum>=0 && randomNum<1/3){
+                                            ComputerMove = 'rock';
+                                            result = 'Tie!';
+                                            countForTie++;
+                                            document.getElementById('tie').textContent = countForTie;
+                                            } 
+                                            document.getElementById('choice').textContent = 'Computer Choose: ' + ComputerMove;
+                    document.getElementById('resultText').textContent = result;
+        const resultEl = document.getElementById('resultText');
+        resultEl.className = ''; 
+
+        if (result === 'YOU WIN!') {
+        resultEl.classList.add('winTheme');
+        } else if (result === 'YOU LOSS!') {
+        resultEl.classList.add('loseTheme');
+        } else {
+        resultEl.classList.add('tieTheme');
+        }
+
+                                        "> Rock </button>
+
+
+
+
+                                            <button class = "R" onclick="
+                                        const randomNum2= Math.random();
+                                            if(randomNum2>=2/3 && randomNum2<1){ // its scissors and you choose paper
+                                            ComputerMove = 'scissor';
+                                            result = 'YOU LOSS!';
+                                            countForLoss++;
+                                            document.getElementById('loss').textContent = countForLoss;
+                                            }
+                                            if(randomNum2>=1/3 && randomNum2<2/3){
+                                            ComputerMove = 'paper';
+                                            result = 'Tie!';
+                                            countForTie++;
+                                            document.getElementById('tie').textContent = countForTie;
+                                            }
+                                            if(randomNum2>=0 && randomNum2<1/3){
+                                            ComputerMove = 'rock';
+                                            result = 'YOU WIN!';
+                                            countForWon++;
+                                            document.getElementById('win').textContent = countForWon;
+                                            } 
+                                            document.getElementById('choice').textContent = 'Computer Choose: ' + ComputerMove;
+                    document.getElementById('resultText').textContent = result;
+                    const resultEl = document.getElementById('resultText');
+        resultEl.className = ''; 
+
+        if (result === 'YOU WIN!') {
+        resultEl.classList.add('winTheme');
+        } else if (result === 'YOU LOSS!') {
+        resultEl.classList.add('loseTheme');
+        } else {
+        resultEl.classList.add('tieTheme');
+        }
+
+                                        " > Paper </button>
+
+
+
+
+                                        <button class = "R" onclick="
+                                        const randomNum3= Math.random();
+                                            if(randomNum3>=2/3 && randomNum3<1){ // its scissors and you choose scissors
+                                            ComputerMove = 'scissor';
+                                            result = 'Tie!';
+                                            countForTie++;
+                                            document.getElementById('tie').textContent = countForTie;
+                                            }
+                                            if(randomNum3>=1/3 && randomNum3<2/3){
+                                            ComputerMove = 'paper';
+                                            result = 'YOU WIN!';
+                                            countForWon++;
+                                            document.getElementById('win').textContent = countForWon;
+                                            }
+                                            if(randomNum3>=0 && randomNum3<1/3){
+                                            ComputerMove = 'rock';
+                                            result = 'YOU LOSS!';
+                                            countForLoss++;
+                                            document.getElementById('loss').textContent = countForLoss;
+                                            } 
+                                            
+                                            document.getElementById('choice').textContent = 'Computer Choose: ' + ComputerMove;
+                    document.getElementById('resultText').textContent = result;
+                    const resultEl = document.getElementById('resultText');
+        resultEl.className = ''; 
+
+        if (result === 'YOU WIN!') {
+        resultEl.classList.add('winTheme');
+        } else if (result === 'YOU LOSS!') {
+        resultEl.classList.add('loseTheme');
+        } else {
+        resultEl.classList.add('tieTheme');
+        }
+
+                                            " > Scissors </button> </div>
+                                <h2 id = "choice">Computer Choose: ....</h2>
+                <h2 id="resultText"></h2>
+            <h3 id="stats" style="color:white;">Win: <span id="win">0</span> &nbsp;&nbsp; Loss: <span id="loss">0</span> &nbsp;&nbsp; Tie: <span id="tie">0</span></h3>
+
+        <h4> Nawaf Al-Mudhhi</h4>
+                                        </body>
+
+                                        <script>
+                        let ComputerMove = '';
+                        let result = '';
+                        let countForWon=0;
+                        let countForLoss=0;
+                        let countForTie=0;
+                                        </script>  
+                                        </html>
